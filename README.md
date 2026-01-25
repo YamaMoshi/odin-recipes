@@ -8,4 +8,7 @@ In this assignment I have shown the understanding of the following:
 I am also getting more acquainted with the usage of git and trying to get a feel for atomic committing and writing qualitative commit messages.  
   
 
-If you find any typos or any other discrepancies, please let me know. While typing in Visual Studio Code, I notice how much I normally rely on spellcheckers ;-)
+If you find any typos or any other discrepancies, please let me know. While typing in Visual Studio Code, I notice how much I normally rely on spellcheckers ;-)  
+  
+  
+Newer version include some styling, this is part of to the "Block and Inline" excersise
