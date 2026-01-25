@@ -1,0 +1,13 @@
+body {
+    background-color: darkblue;
+    font-family: Verdana, sans-serif;
+    color: lightsalmon;
+}
+
+h1, h2 {
+    font-family: Garamond, serif;
+}
+
+a {
+    background-color: bisque;
+}
