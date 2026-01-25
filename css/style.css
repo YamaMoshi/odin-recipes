@@ -10,6 +10,9 @@ body {
     
 }
 
+a {
+    background-color: bisque;
+}
 
 h1, h2 {
     font-family: Garamond, serif;
