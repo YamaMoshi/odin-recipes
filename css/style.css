@@ -1,6 +1,15 @@
 body {
+    background-color: lightsalmon;
     font-family: Verdana, sans-serif;
+    color: darkblue;
 }
+
+#index {
+    background-color: darkblue;
+    color: lightsalmon;
+    
+}
+
 
 h1, h2 {
     font-family: Garamond, serif;
